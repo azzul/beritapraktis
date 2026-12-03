@@ -148,10 +148,10 @@
     <!-- Editorial Footer -->
     <footer class="mt-16 border-t border-gray-200 bg-white">
         <div class="mx-auto max-w-7xl px-4 py-12 sm:px-6">
-            <div class="grid grid-cols-1 gap-8 md:grid-cols-5">
-                <div class="md:col-span-2">
+            <div class="grid grid-cols-1 gap-8 md:grid-cols-4">
+                <div>
                     <img src="{{ asset('images/logo.svg') }}" alt="BeritaPraktis" class="h-8 w-auto">
-                    <p class="mt-3 max-w-md text-sm leading-relaxed text-gray-600">
+                    <p class="mt-3 text-sm leading-relaxed text-gray-600">
                         BeritaPraktis adalah portal berita independen dan platform publikasi press release gratis Indonesia.
                         Mengutamakan jurnalisme informatif minimal 900 kata, bebas hoaks, judi online, dan pornografi.
                     </p>
