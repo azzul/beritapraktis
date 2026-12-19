@@ -47,6 +47,15 @@ class PressReleaseClientSeeder extends Seeder
                 'fallback_image' => 'images/seed/press-sarana-rentcar.jpg',
                 'image_caption' => 'Foto: Dokumentasi Armada Eksekutif | Sumber rilis: Sarana Rent Car',
             ],
+            [
+                'title' => 'Pasar Lampung Hadirkan Layanan Belanja Sayur, Daging, dan Ikan Segar Online dengan Garansi Kesegaran serta COD',
+                'excerpt' => 'Melayani 100+ konsumen dan 200+ transaksi harian, Pasar Lampung (pasarlampung.com) menjangkau Bandar Lampung, Metro, Pesawaran, hingga Lampung Selatan dengan sortir produk setiap hari.',
+                'content' => $this->buildPasarLampungArticle(),
+                'source_name' => 'Pasar Lampung',
+                'seed_image' => public_path('images/seed/press-pasar-lampung.jpg'),
+                'fallback_image' => 'images/seed/press-pasar-lampung.jpg',
+                'image_caption' => 'Foto: Ilustrasi Bahan Pangan Segar | Sumber rilis: Pasar Lampung',
+            ],
         ];
 
         foreach ($articles as $index => $item) {
@@ -160,6 +169,47 @@ HTML;
 <p>Selain mobilitas dalam kota Jakarta, Tangerang, Bekasi, Depok, dan Bogor, tersedia pula paket perjalanan luar kota pulang-pergi (PP) maupun menginap dari Jakarta menuju Bandung, Puncak, Sukabumi, Anyer, Cirebon, Dieng, Semarang, Yogyakarta, Solo, Malang, Surabaya, Lampung, hingga Pulau Bali. Pelanggan dapat memilih durasi sewa 12 jam, full day, drop-off, harian, mingguan, hingga kontrak sewa bulanan bagi perusahaan dengan rincian komponen biaya yang dijelaskan secara transparan sejak awal sebelum pembayaran DP.</p>
 
 <p>Bagi instansi, perusahaan, maupun keluarga yang membutuhkan transportasi nyaman dengan pengemudi berpengalaman di Jakarta dan sekitarnya, daftar lengkap armada serta konsultasi pemesanan 24 jam dapat diakses langsung melalui situs resmi <a href="https://saranarentcar.id" target="_blank" rel="noopener">layanan sewa Hiace dan Alphard Jakarta</a>.</p>
+HTML;
+    }
+
+    private function buildPasarLampungArticle(): string
+    {
+        return <<<HTML
+<p><strong>BANDAR LAMPUNG, BeritaPraktis</strong> — Kesibukan aktivitas kerja dan rutinitas rumah tangga di wilayah perkotaan maupun penyangga Provinsi Lampung kerap membuat masyarakat kesulitan meluangkan waktu untuk berbelanja kebutuhan dapur setiap pagi. Menjawab kebutuhan tersebut, <a href="https://pasarlampung.com" target="_blank" rel="noopener">Pasar Lampung</a> menghadirkan layanan belanja sayur, daging, ikan, serta bahan pokok secara online dengan standar sortir harian dan sistem pengantaran langsung ke rumah pelanggan.</p>
+
+<p>Melalui platform digital yang mudah diakses dari ponsel maupun komputer, Pasar Lampung kini telah melayani lebih dari 100 konsumen harian dengan lebih dari 200 transaksi setiap harinya. Kehadiran layanan ini menjadi alternatif praktis bagi keluarga, pekerja kantoran, hingga pelaku usaha kuliner yang membutuhkan pasokan bahan pangan segar tanpa harus menghadapi antrean, kemacetan, maupun keterbatasan waktu di pasar tradisional.</p>
+
+<h2>Jangkauan Pengiriman Meliputi Empat Wilayah Utama di Lampung</h2>
+<p>Sebagai layanan <a href="https://pasarlampung.com" target="_blank" rel="noopener">belanja sayur daging ikan online Lampung</a> yang berfokus pada kecepatan distribusi bahan pangan segar, jangkauan pengiriman Pasar Lampung mencakup empat area utama, yakni Kota Bandar Lampung, Kota Metro, Kabupaten Pesawaran, dan Kabupaten Lampung Selatan. Pengelolaan rute pengiriman yang terstruktur memungkinkan bahan makanan tiba dalam kondisi tetap segar dan siap diolah oleh pelanggan.</p>
+
+<p>Pemilihan area layanan yang terfokus di Lampung bagian selatan dan tengah ini dilakukan agar rantai pasok dari titik sortir menuju alamat konsumen tetap singkat. Dengan jarak tempuh distribusi yang terjaga, sayuran hijau, buah potong, daging ayam, hingga ikan segar tidak mengalami penurunan kualitas akibat perjalanan terlalu lama di jalan.</p>
+
+<h2>Pilihan Kategori Lengkap: Dari Sayur Segar hingga Paket Masak Praktis</h2>
+<p>Untuk memudahkan perencanaan menu harian keluarga, katalog produk di Pasar Lampung disusun ke dalam beberapa kategori utama yang relevan dengan kebutuhan dapur masyarakat Indonesia. Pelanggan dapat memilih langsung kategori Sayur Segar yang mencakup beragam sayuran daun seperti sawi, kangkung, dan bayam, serta sayuran buah seperti jagung manis, tomat, dan aneka cabai segar seperti cabai hijau keriting.</p>
+
+<p>Selain sayuran, tersedia pula kategori Daging &amp; Ikan yang menyediakan ayam potong broiler per ekor dengan bobot terjaga, ikan segar pilihan, serta olahan protein harian seperti tempe daun. Bagi konsumen yang menginginkan kepraktisan ekstra tanpa harus menimbang komponen satu per satu, tersedia kategori Paket Sayur Praktis—mulai dari paket sayur asem, paket sop, paket sayur lodeh, hingga paket capcay—dengan kisaran harga ekonomis sekitar Rp7.000 hingga Rp12.000 per paket.</p>
+
+<p>Kelengkapan belanja juga didukung kategori Bahan Pokok, Buah Segar seperti semangka manis potongan, serta Bumbu Racik instan dan rempah dapur untuk menu harian seperti ayam goreng, ikan goreng, tempe goreng, hingga nasi goreng dengan harga mulai dari Rp1.000 hingga Rp5.000 per kemasan.</p>
+
+<h2>Sortir Produk Setiap Hari dan Jaminan Garansi Segar</h2>
+<p>Salah satu keraguan umum konsumen saat membeli bahan pangan basah secara daring adalah kesesuaian kesegaran produk ketika sampai di tangan penerima. Untuk menjawab kekhawatiran tersebut, tim operasional Pasar Lampung menerapkan prosedur sortir setiap hari sebelum pesanan dikemas dan diberangkatkan.</p>
+
+<p>Setiap sayuran yang layu, buah yang memar, atau bahan pangan yang tidak memenuhi standar kelayakan langsung dipisahkan pada tahap pemeriksaan awal. Komitmen ini diperkuat dengan kebijakan Garansi Segar yang memberi rasa aman bagi pelanggan apabila menemukan ketidaksesuaian kondisi barang saat pesanan diterima di rumah.</p>
+
+<h2>Kemudahan Sistem Pembayaran Cash on Delivery (COD)</h2>
+<p>Selain jaminan mutu bahan pangan, fleksibilitas transaksi menjadi faktor penting yang mendorong adopsi belanja kebutuhan dapur secara online di daerah. Pasar Lampung menyediakan metode pembayaran di tempat atau Cash on Delivery (COD) di samping opsi pembayaran digital, sehingga pelanggan dapat memeriksa pesanan terlebih dahulu saat kurir tiba di lokasi.</p>
+
+<p>Sistem COD ini sangat membantu konsumen rumah tangga yang baru pertama kali mencoba belanja pasar secara daring maupun pelanggan yang ingin memastikan kelengkapan barang sebelum melakukan pelunasan. Transparansi harga yang tercantum langsung pada halaman produk juga memudahkan ibu rumah tangga dan pengelola dapur mengatur anggaran belanja mingguan secara lebih terukur.</p>
+
+<h2>Efisiensi Waktu bagi Keluarga Modern dan Pelaku Usaha Kuliner</h2>
+<p>Bagi pasangan bekerja, mahasiswa, maupun orang tua dengan anak kecil di Bandar Lampung dan sekitarnya, berbelanja di pasar pada pagi hari sering kali menyita satu hingga dua jam waktu berharga. Melalui pemesanan online di Pasar Lampung, proses pemilihan bahan baku dapur cukup dilakukan dalam beberapa menit melalui katalog kategori yang rapi, lengkap dengan fitur pencarian produk serta informasi varian berat dan harga.</p>
+
+<p>Tidak hanya untuk konsumsi rumah tangga, ketersediaan stok harian yang stabil serta harga yang kompetitif juga bermanfaat bagi pelaku usaha kuliner skala kecil seperti warung makan, katering rumahan, dan usaha kulinari harian di Bandar Lampung, Metro, Pesawaran, serta Lampung Selatan. Dengan pasokan bahan baku yang diantar langsung, pemilik usaha dapat lebih fokus pada proses pengolahan makanan dan pelayanan pelanggan.</p>
+
+<h2>Mendorong Digitalisasi Ekosistem Pangan Lokal di Provinsi Lampung</h2>
+<p>Pertumbuhan transaksi harian yang konsisten menunjukkan bahwa masyarakat Lampung semakin terbuka terhadap pemanfaatan teknologi untuk memenuhi kebutuhan pokok sehari-hari. Dengan menggabungkan kualitas produk pasar segar, kurasi harian yang disiplin, serta kemudahan pemesanan daring, Pasar Lampung turut mendorong perputaran ekonomi pangan lokal agar lebih efisien dan menjangkau konsumen lebih luas.</p>
+
+<p>Ke depan, pengembangan katalog produk serta peningkatan kecepatan layanan pengiriman diharapkan terus memperluas akses masyarakat terhadap bahan pangan sehat, segar, dan hemat di seluruh wilayah layanan. Masyarakat di Bandar Lampung, Metro, Pesawaran, dan Lampung Selatan dapat langsung menelusuri ketersediaan sayur, daging, ikan, buah, hingga bumbu dapur harian melalui laman resmi Pasar Lampung.</p>
 HTML;
     }
 }
