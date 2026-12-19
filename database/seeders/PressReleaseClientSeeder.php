@@ -54,7 +54,7 @@ class PressReleaseClientSeeder extends Seeder
                 'source_name' => 'Pasar Lampung',
                 'seed_image' => public_path('images/seed/press-pasar-lampung.jpg'),
                 'fallback_image' => 'images/seed/press-pasar-lampung.jpg',
-                'image_caption' => 'Foto: Ilustrasi Bahan Pangan Segar | Sumber rilis: Pasar Lampung',
+                'image_caption' => 'Foto: Dokumentasi Pasar Lampung | Sumber rilis: Pasar Lampung',
             ],
         ];
 
